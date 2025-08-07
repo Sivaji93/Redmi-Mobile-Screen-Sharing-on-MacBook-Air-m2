@@ -1,0 +1,24 @@
+Scrcpy (Free, USB)
+
+Scrcpy is a free, open-source tool for mirroring Android screens to Mac.
+
+Steps:
+
+Install Homebrew (if not already):
+Open Terminal on Mac and run:
+
+sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+Install Scrcpy:
+
+sh
+brew install scrcpy
+Enable USB debugging on Redmi (see steps in Vysor section).
+
+Connect phone to Mac via USB.
+
+Run in Terminal:
+
+sh
+scrcpy
+Your Redmi screen should appear on your Mac.
